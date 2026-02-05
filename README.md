@@ -1,0 +1,1 @@
+Gotorch is a fork/Go version of the [PyTorch](https://github.com/pytorch/pytorch) project.
